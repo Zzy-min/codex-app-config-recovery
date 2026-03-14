@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex App Config Recovery"
+  short_description: "Recover broken Codex App config on Windows"
+  default_prompt: "Use $codex-app-config-recovery to fix Codex App when settings fall back to defaults or sandbox setup fails."
